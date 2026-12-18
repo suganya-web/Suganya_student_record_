@@ -1,1 +1,1 @@
-# shamini_student_record.c
+# suganya_student_record.c
